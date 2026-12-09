@@ -2,11 +2,11 @@
 
 **Desenvolvedor Full Stack** com foco em **C# (.NET)** no back-end e **React com TypeScript** no front-end, unindo engenharia de software com bagagem prática em **UI/UX Design**.
 
-- 💼 Atualmente trabalho como Desenvolvedor Full Stack na **Fazsoft**, atuando na modernização de sistemas desktop legado para a web, construção de interfaces responsivas e integrações com APIs REST.
-- 🎨 Minha origem no design de interfaces (**Figma**) facilita a ponte entre layout e código — estruturando componentes reutilizáveis, acessíveis e alinhados à experiência do usuário.
-- 🤖 Venho me aprofundando no desenvolvimento assistido por IA, utilizando agentes de código (**Claude Code** e **Google Antigravity**) no dia a dia para refatoração, análise de código e ganho de produtividade.
-- 🎓 Formado em Análise e Desenvolvimento de Sistemas pela **FATEC Sorocaba**.
-- 🏍️ Fora do código: gosto de andar de moto, treinar e acompanhar o pôr do sol.
+- Atualmente trabalho como Desenvolvedor Full Stack na **Fazsoft**, construção de interfaces responsivas, integrações com APIs REST aplicando as melhores práticas da Engenharia de software
+- Minha origem no design de interfaces (**Figma**) facilita a ponte entre layout e código — estruturando componentes reutilizáveis e alinhados à experiência do usuário.
+- Venho me aprofundando no desenvolvimento assistido por IA, utilizando agentes de código (**Claude Code** e **Google Antigravity**) no dia a dia para refatoração, análise de código e ganho de produtividade.
+- Formado em Análise e Desenvolvimento de Sistemas pela **FATEC Sorocaba**.
+- Fora do código: gosto de andar de moto, academia e atividades ao ar livre.
 
 ---
 
